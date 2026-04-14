@@ -1,0 +1,104 @@
+{
+  "nav": {
+    "home": "首页",
+    "cases": "开箱",
+    "inventory": "库存",
+    "deposit": "充值",
+    "profile": "个人资料",
+    "faq": "常见问题"
+  },
+  "common": {
+    "price": "价格",
+    "items": "件物品",
+    "rtp": "回报率",
+    "balance": "余额",
+    "loading": "加载中...",
+    "search": "搜索..."
+  },
+  "cases": {
+    "open_case": "开箱",
+    "opening_spinning": "转动中...",
+    "opening_reveal": "揭晓物品！",
+    "you_won": "恭喜获得！",
+    "all": "全部",
+    "standard": "标准",
+    "premium": "高级",
+    "exclusive": "专属",
+    "knife": "匕首",
+    "search": "搜索箱子...",
+    "no_results": "未找到箱子"
+  },
+  "chat": {
+    "live_chat": "实时聊天",
+    "online": "在线",
+    "offline": "离线",
+    "type_message": "输入消息...",
+    "login_required": "登录后即可聊天",
+    "send": "发送"
+  },
+  "auth": {
+    "login_steam": "使用 Steam 登录",
+    "logout": "退出登录",
+    "welcome": "欢迎！",
+    "login_description": "使用 Steam 账号登录开始开箱",
+    "privacy_note": "我们不会存储您的 Steam 凭证。使用安全的 OAuth 认证。"
+  },
+  "home": {
+    "hero_description": "使用我们可验证公平的开箱系统发现稀有 CS2 皮肤。立即开箱并即时提取您的奖励！",
+    "browse_cases": "浏览所有箱子",
+    "featured_cases": "精选箱子",
+    "view_all": "查看全部",
+    "live_openings": "实时开箱动态",
+    "instant_withdraw": "即时提现",
+    "instant_withdraw_desc": "几分钟内即可将皮肤提取到您的 Steam 库存中。",
+    "provably_fair": "可验证公平",
+    "provably_fair_desc": "我们的系统使用加密验证确保所有开箱结果公平。",
+    "secure": "安全可信",
+    "secure_desc": "银行级安全，采用 Steam OAuth2 认证保护。"
+  },
+  "inventory": {
+    "title": "我的库存",
+    "empty": "您的库存为空",
+    "sell": "出售",
+    "withdraw": "提现",
+    "sell_for": "出售价格",
+    "confirm_sell": "确认出售",
+    "sell_note": "物品按市场价 85% 回收"
+  },
+  "deposit": {
+    "title": "充值",
+    "select_amount": "选择金额",
+    "payment_method": "支付方式",
+    "bonus": "赠金",
+    "min_deposit": "最低充值：€1"
+  },
+  "profile": {
+    "title": "个人资料",
+    "stats": "统计数据",
+    "total_openings": "开箱总数",
+    "total_spent": "总消费",
+    "inventory_value": "库存价值",
+    "trade_url": "交易链接",
+    "update_trade_url": "更新交易链接"
+  },
+  "footer": {
+    "quick_links": "快速链接",
+    "support": "客服支持",
+    "legal": "法律条款",
+    "terms": "服务条款",
+    "privacy": "隐私政策",
+    "provably_fair": "公平性验证",
+    "connect": "联系我们"
+  },
+  "faq": {
+    "title": "常见问题",
+    "q1": "如何提取我的皮肤？",
+    "a1": "进入库存，选择您想提取的物品，点击「提取」。输入您有效的 Steam 交易链接并确认。物品通常在 15 分钟内发送。",
+    "q2": "公平性验证如何工作？",
+    "a2": "我们的系统使用服务器种子、客户端种子和随机数组合来生成每个结果。您可以使用我们的验证工具验证每一次开箱结果。",
+    "q3": "支持哪些支付方式？",
+    "a3": "我们接受所有主流信用卡、加密货币和各种电子钱包。所有交易均通过 SSL 加密保护。",
+    "q4": "我的账户安全吗？",
+    "a4": "是的！我们使用 Steam 官方 OAuth2 认证，这意味着我们不会看到或存储您的密码。所有交易都经过加密。"
+  }
+}
