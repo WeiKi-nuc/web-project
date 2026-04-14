@@ -1,0 +1,171 @@
+{
+  "nav": {
+    "home": "首页",
+    "cases": "箱子",
+    "games": "小游戏",
+    "inventory": "库存",
+    "profile": "个人资料",
+    "history": "历史记录",
+    "deposit": "充值",
+    "withdraw": "提现",
+    "affiliate": "推广",
+    "admin": "管理面板",
+    "login": "Steam 登录",
+    "logout": "退出登录"
+  },
+  "home": {
+    "hero_title": "开启 CS2 箱子，赢取大奖",
+    "hero_subtitle": "最受信任的 CS2 开箱平台，支持即时提现",
+    "featured_cases": "精选箱子",
+    "recent_drops": "最近掉落",
+    "live_feed": "实时掉落",
+    "stats": {
+      "users": "活跃用户",
+      "cases_opened": "已开箱子",
+      "total_won": "总赢得"
+    }
+  },
+  "cases": {
+    "all_cases": "所有箱子",
+    "categories": "分类",
+    "sort_by": "排序方式",
+    "price_asc": "价格：从低到高",
+    "price_desc": "价格：从高到低",
+    "rtp": "最高回报率",
+    "newest": "最新",
+    "open_case": "开启箱子",
+    "price": "价格",
+    "rtp": "回报率",
+    "items": "物品",
+    "probability": "概率",
+    "value": "价值"
+  },
+  "case_opening": {
+    "opening": "开启中...",
+    "you_won": "你获得了！",
+    "profit": "盈利",
+    "loss": "亏损",
+    "sell_now": "立即出售",
+    "keep_item": "保留物品",
+    "try_again": "再试一次",
+    "insufficient_balance": "余额不足",
+    "deposit_now": "立即充值"
+  },
+  "inventory": {
+    "title": "我的库存",
+    "total_value": "总价值",
+    "items": "件物品",
+    "sell_selected": "出售选中",
+    "withdraw_selected": "提现选中",
+    "sell_all": "全部出售",
+    "empty_inventory": "你的库存是空的",
+    "open_cases": "开启一些箱子来获取物品"
+  },
+  "profile": {
+    "title": "个人资料",
+    "balance": "余额",
+    "total_wagered": "总投注",
+    "total_won": "总赢得",
+    "profit": "总盈利",
+    "cases_opened": "已开箱子",
+    "trade_url": "Steam 交易链接",
+    "update_trade_url": "更新交易链接",
+    "affiliate_code": "你的推广码",
+    "copy_code": "复制推广码"
+  },
+  "history": {
+    "title": "历史记录",
+    "case_openings": "开箱记录",
+    "transactions": "交易记录",
+    "games": "游戏记录",
+    "no_history": "暂无记录"
+  },
+  "deposit": {
+    "title": "充值",
+    "select_amount": "选择金额",
+    "custom_amount": "自定义金额",
+    "payment_method": "支付方式",
+    "proceed": "前往支付",
+    "min_deposit": "最低充值",
+    "bonus": "奖励"
+  },
+  "withdraw": {
+    "title": "提现",
+    "available": "可提现",
+    "pending": "待处理提现",
+    "trade_url_required": "请先设置 Steam 交易链接",
+    "request_withdrawal": "申请提现"
+  },
+  "games": {
+    "title": "小游戏",
+    "coinflip": "硬币翻转",
+    "crash": "崩盘",
+    "jackpot": "奖池",
+    "bet_amount": "下注金额",
+    "heads": "正面",
+    "tails": "反面",
+    "multiplier": "倍数",
+    "cashout": "兑现",
+    "next_round": "下一轮即将开始...",
+    "total_pot": "总奖池",
+    "participants": "参与者",
+    "time_remaining": "剩余时间",
+    "winner": "获胜者"
+  },
+  "affiliate": {
+    "title": "推广计划",
+    "your_code": "你的推广码",
+    "referrals": "总推荐人数",
+    "commission": "已赚取佣金",
+    "withdraw_commission": "提取佣金",
+    "claim_code": "使用推广码",
+    "enter_code": "输入推广码",
+    "claim": "使用"
+  },
+  "admin": {
+    "dashboard": "仪表盘",
+    "users": "用户管理",
+    "cases": "箱子管理",
+    "withdrawals": "提现管理",
+    "analytics": "数据分析",
+    "total_users": "总用户数",
+    "total_wagered": "总投注额",
+    "pending_withdrawals": "待处理提现",
+    "create_case": "创建箱子",
+    "edit_case": "编辑箱子",
+    "delete_case": "删除箱子",
+    "add_item": "添加物品",
+    "process": "处理",
+    "approve": "批准",
+    "reject": "拒绝"
+  },
+  "chat": {
+    "placeholder": "输入消息...",
+    "send": "发送",
+    "online": "在线"
+  },
+  "common": {
+    "loading": "加载中...",
+    "error": "发生错误",
+    "success": "成功",
+    "cancel": "取消",
+    "confirm": "确认",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "close": "关闭",
+    "search": "搜索",
+    "filter": "筛选",
+    "all": "全部",
+    "none": "无"
+  },
+  "rarity": {
+    "consumer": "消费级",
+    "industrial": "工业级",
+    "milspec": "军规级",
+    "restricted": "受限",
+    "classified": "保密",
+    "covert": "隐秘",
+    "gold": "特殊/金色"
+  }
+}
