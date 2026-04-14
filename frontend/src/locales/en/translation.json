@@ -1,0 +1,171 @@
+{
+  "nav": {
+    "home": "Home",
+    "cases": "Cases",
+    "games": "Mini Games",
+    "inventory": "Inventory",
+    "profile": "Profile",
+    "history": "History",
+    "deposit": "Deposit",
+    "withdraw": "Withdraw",
+    "affiliate": "Affiliate",
+    "admin": "Admin Panel",
+    "login": "Login with Steam",
+    "logout": "Logout"
+  },
+  "home": {
+    "hero_title": "Open CS2 Cases & Win Big",
+    "hero_subtitle": "The most trusted platform for CS2 case opening with instant withdrawals",
+    "featured_cases": "Featured Cases",
+    "recent_drops": "Recent Drops",
+    "live_feed": "Live Drop Feed",
+    "stats": {
+      "users": "Active Users",
+      "cases_opened": "Cases Opened",
+      "total_won": "Total Won"
+    }
+  },
+  "cases": {
+    "all_cases": "All Cases",
+    "categories": "Categories",
+    "sort_by": "Sort By",
+    "price_asc": "Price: Low to High",
+    "price_desc": "Price: High to Low",
+    "rtp": "Best RTP",
+    "newest": "Newest",
+    "open_case": "Open Case",
+    "price": "Price",
+    "rtp": "RTP",
+    "items": "Items",
+    "probability": "Probability",
+    "value": "Value"
+  },
+  "case_opening": {
+    "opening": "Opening...",
+    "you_won": "You Won!",
+    "profit": "Profit",
+    "loss": "Loss",
+    "sell_now": "Sell Now",
+    "keep_item": "Keep Item",
+    "try_again": "Try Again",
+    "insufficient_balance": "Insufficient Balance",
+    "deposit_now": "Deposit Now"
+  },
+  "inventory": {
+    "title": "My Inventory",
+    "total_value": "Total Value",
+    "items": "items",
+    "sell_selected": "Sell Selected",
+    "withdraw_selected": "Withdraw Selected",
+    "sell_all": "Sell All",
+    "empty_inventory": "Your inventory is empty",
+    "open_cases": "Open some cases to get items"
+  },
+  "profile": {
+    "title": "Profile",
+    "balance": "Balance",
+    "total_wagered": "Total Wagered",
+    "total_won": "Total Won",
+    "profit": "Total Profit",
+    "cases_opened": "Cases Opened",
+    "trade_url": "Steam Trade URL",
+    "update_trade_url": "Update Trade URL",
+    "affiliate_code": "Your Affiliate Code",
+    "copy_code": "Copy Code"
+  },
+  "history": {
+    "title": "History",
+    "case_openings": "Case Openings",
+    "transactions": "Transactions",
+    "games": "Games",
+    "no_history": "No history yet"
+  },
+  "deposit": {
+    "title": "Deposit",
+    "select_amount": "Select Amount",
+    "custom_amount": "Custom Amount",
+    "payment_method": "Payment Method",
+    "proceed": "Proceed to Payment",
+    "min_deposit": "Minimum deposit",
+    "bonus": "Bonus"
+  },
+  "withdraw": {
+    "title": "Withdraw",
+    "available": "Available for Withdrawal",
+    "pending": "Pending Withdrawals",
+    "trade_url_required": "Please set your Steam Trade URL first",
+    "request_withdrawal": "Request Withdrawal"
+  },
+  "games": {
+    "title": "Mini Games",
+    "coinflip": "Coinflip",
+    "crash": "Crash",
+    "jackpot": "Jackpot",
+    "bet_amount": "Bet Amount",
+    "heads": "Heads",
+    "tails": "Tails",
+    "multiplier": "Multiplier",
+    "cashout": "Cashout",
+    "next_round": "Next Round Starting...",
+    "total_pot": "Total Pot",
+    "participants": "Participants",
+    "time_remaining": "Time Remaining",
+    "winner": "Winner"
+  },
+  "affiliate": {
+    "title": "Affiliate Program",
+    "your_code": "Your Affiliate Code",
+    "referrals": "Total Referrals",
+    "commission": "Commission Earned",
+    "withdraw_commission": "Withdraw Commission",
+    "claim_code": "Claim Affiliate Code",
+    "enter_code": "Enter affiliate code",
+    "claim": "Claim"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "users": "Users",
+    "cases": "Cases Management",
+    "withdrawals": "Withdrawals",
+    "analytics": "Analytics",
+    "total_users": "Total Users",
+    "total_wagered": "Total Wagered",
+    "pending_withdrawals": "Pending Withdrawals",
+    "create_case": "Create Case",
+    "edit_case": "Edit Case",
+    "delete_case": "Delete Case",
+    "add_item": "Add Item",
+    "process": "Process",
+    "approve": "Approve",
+    "reject": "Reject"
+  },
+  "chat": {
+    "placeholder": "Type a message...",
+    "send": "Send",
+    "online": "Online"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "none": "None"
+  },
+  "rarity": {
+    "consumer": "Consumer Grade",
+    "industrial": "Industrial Grade",
+    "milspec": "Mil-Spec Grade",
+    "restricted": "Restricted",
+    "classified": "Classified",
+    "covert": "Covert",
+    "gold": "Gold / Special"
+  }
+}
